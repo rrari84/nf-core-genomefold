@@ -1,0 +1,17 @@
+repository_type: pipeline
+
+nf_core_version: 3.5.2
+
+lint: {}
+
+template:
+  org: nf-core
+  name: genomefold
+  description: Tissue-specific regulatory variant effect prediction pipeline
+  author: Areeba Rahu
+  version: 1.0.0dev
+  force: true
+  outdir: .
+  skip_features:
+    - gpu
+  is_nfcore: true
